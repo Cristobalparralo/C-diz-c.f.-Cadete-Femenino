@@ -1,0 +1,13 @@
+WEB DE GESTIÓN DEPORTIVA · CÁDIZ CF
+
+1. Abre web_cadiz_cf.html con Chrome, Edge, Firefox o Safari.
+2. La web ya contiene una copia de los datos actuales de cadiz_cf.xlsx.
+3. Para mostrar una versión más reciente, pulsa "Cargar Excel actualizado" y selecciona el archivo.
+4. El Excel se procesa únicamente dentro del navegador.
+5. Para publicar: sube web_cadiz_cf.html a un hosting estático y renómbralo index.html.
+
+IMPORTANTE
+- La actualización cargada desde el botón es temporal y no modifica el HTML.
+- Para una publicación que se actualice sola al cambiar Excel hace falta alojar el Excel y añadir una fuente de datos o automatización.
+- La web interpreta la fecha desde el ID de partido YYYYMMDD-XX cuando está disponible, evitando inconsistencias de formato de fecha de Excel.
+- El importador dinámico usa SheetJS desde una CDN; requiere conexión la primera vez. Los datos incrustados se ven también sin conexión.
